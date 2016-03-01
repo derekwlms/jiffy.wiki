@@ -8,8 +8,19 @@ Or, to just use the thing, try the [online version](http://jiffy.paymenthorizons
 
 Then, run through one of the options below from a command line.
 
+## GitHub Clone Option
+    git clone https://github.com/derekwlms/jiffy.git
+    cd jiffy
+    bower install
+    grunt serve
+
 ## NPM (node.js) Option
-* `npm install jiffy-editor`
-* `cd node_modules/jiffy-editor`
-* `bower install`
-* `grunt serve` 
+    npm install jiffy-editor
+    cd node_modules/jiffy-editor
+    bower install
+    grunt serve
+
+## Bower Option
+    bower install jiffy
+    cd bower_components/jiffy
+    grunt serve
