@@ -3,13 +3,15 @@
 Jiffy is a JavaScript single-page app for flat file viewing and editing.  It uses the [JavaScript File API](https://www.w3.org/TR/file-upload/) for all local file operations.
 
 Jiffy uses the following libraries:
-* [AngularJS 1.x](https://angularjs.org/).  I might port it to Angular 2 once that's ready.
-* [Bootstrap CSS](http://getbootstrap.com/css/).  
-* [UI Bootstrap](https://angular-ui.github.io/bootstrap/), rather than Bootstrap JavaScript.  Because it's the Angular way.
+* [AngularJS 1.x](https://angularjs.org/). I might port it to Angular 2 once that's ready.
+* [Bootstrap CSS](http://getbootstrap.com/css/)
+* [UI Bootstrap](https://angular-ui.github.io/bootstrap/), rather than Bootstrap JavaScript. Because it's the Angular way.
 * [AngularUI Router](https://github.com/angular-ui/ui-router). But I may remove it later in the name of simplicity.
 * [lodash](https://lodash.com/)
 
-Jiffy deliberately does not use jQuery
+Jiffy deliberately does not use:
+* [jQuery](https://jquery.com/). jqLite only, thank you. Because it's the Angular way.
+* [RequireJS](http://requirejs.org/). Because I wanted to see if I could live without it. I did, quite happily.
 
 ## Code Docs
 
