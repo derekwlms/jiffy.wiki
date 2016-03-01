@@ -2,4 +2,4 @@
 
 * [[Installation]]
 * [[File Definitions]]
-* [[Documentation]]
+* [[Developer Documentation]]
