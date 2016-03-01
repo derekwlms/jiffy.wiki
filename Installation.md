@@ -4,7 +4,6 @@ Or, to just use the thing, try the [online version](http://jiffy.paymenthorizons
 1. If you don't already have node.js, download and install it from [nodejs.org](https://nodejs.org/en/).
 2. From a command prompt, run:
  * `npm install -g bower grunt-cli`
- * `bower install`
 
 Then, run through one of the options below from a command line.
 
