@@ -17,7 +17,7 @@ Jiffy deliberately does not use:
 
 See the [Ngdocs](http://paymenthorizons.com/jiffyfiles/docs).
 
-Use `grunt docs` to update the ngdocs.  Then, run `node docserver.js` and [open in a browser](http://localhost:3000/docs).
+Use `grunt docs` to update the ngdocs.  Then, run `node webserver.js` and [open in a browser](http://localhost/docs).
 
 ## License
 Jiffy is released under the [ISC License](https://opensource.org/licenses/ISC).  See LICENSE.txt.
