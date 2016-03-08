@@ -12,6 +12,7 @@ Jiffy uses the following libraries:
 Jiffy deliberately does not use:
 * [jQuery](https://jquery.com/). jqLite only, thank you. Because it's the Angular way.
 * [RequireJS](http://requirejs.org/). Because I wanted to see if I could live without it. I did, quite happily.
+* [Bulky](http://dev.sencha.com/extjs/5.1.0/examples/) [UI](http://demos.telerik.com/kendo-ui) [widget](http://demos.dojotoolkit.org/demos/) [libraries](http://webix.com/).  Jiffy sticks to standard HTML with AngularJS.
 
 ## Code Docs
 

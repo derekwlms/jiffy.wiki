@@ -2,12 +2,13 @@ Jiffy is available from [GitHub](https://github.com/derekwlms/jiffy), [NPM](http
 Or, to just use the thing, try the [online version](http://jiffy.paymenthorizons.com/).
 ## Prerequisites
 1. If you don't already have git and node.js, download and install them from [git-scm.com](https://git-scm.com/) and [nodejs.org](https://nodejs.org/en/).
+  * For linux: `sudo apt-get install git nodejs-legacy npm` (and also `sudo` the installs below).
 2. From a command prompt, run:
  * `npm install -g bower grunt-cli`
 
 Then, run through one of the options below from a command line.
 
-For a faster startup time, you can replace `grunt serve` with `node webserver.js` and then open your browser to http://localhost/app. 
+For a faster startup time, you can replace `grunt serve` with `node webserver.js` and then open your browser to [http://localhost/app](http://localhost/app). 
 
 ## GitHub Clone Option
     git clone https://github.com/derekwlms/jiffy.git
